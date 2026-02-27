@@ -1,0 +1,283 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\23326\\Desktop\\FBN\\LoanOriginationCreditDecisionSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C6AC7FB1-CD80-4201-A337-D301037CDA3A}|..\\LoanOrigination.Application\\LoanOrigination.Application.csproj|c:\\users\\23326\\desktop\\fbn\\loanorigination.application\\services\\loanapplicationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6AC7FB1-CD80-4201-A337-D301037CDA3A}|..\\LoanOrigination.Application\\LoanOrigination.Application.csproj|c:\\users\\23326\\desktop\\fbn\\loanorigination.application\\services\\iloanapplicationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ADD35C7-A918-4DD5-9A14-BC3CBDC247D1}|..\\LoanOrigination.Infrastructure\\LoanOrigination.Infrastructure.csproj|c:\\users\\23326\\desktop\\fbn\\loanorigination.infrastructure\\repository\\iloanapplicationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5370DC76-3FB3-40A9-84A4-1AB1037792AD}|LoanOriginationCreditDecisionSystem.csproj|c:\\users\\23326\\desktop\\fbn\\loanoriginationcreditdecisionsystem\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5370DC76-3FB3-40A9-84A4-1AB1037792AD}|LoanOriginationCreditDecisionSystem.csproj|solutionrelative:global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ADD35C7-A918-4DD5-9A14-BC3CBDC247D1}|..\\LoanOrigination.Infrastructure\\LoanOrigination.Infrastructure.csproj|c:\\users\\23326\\desktop\\fbn\\loanorigination.infrastructure\\repository\\inmemoryloanrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5370DC76-3FB3-40A9-84A4-1AB1037792AD}|LoanOriginationCreditDecisionSystem.csproj|c:\\users\\23326\\desktop\\fbn\\loanoriginationcreditdecisionsystem\\areas\\loanadministration\\controllers\\loancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5370DC76-3FB3-40A9-84A4-1AB1037792AD}|LoanOriginationCreditDecisionSystem.csproj|solutionrelative:areas\\loanadministration\\controllers\\loancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5370DC76-3FB3-40A9-84A4-1AB1037792AD}|LoanOriginationCreditDecisionSystem.csproj|c:\\users\\23326\\desktop\\fbn\\loanoriginationcreditdecisionsystem\\areas\\loanadministration\\models\\createloanviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5370DC76-3FB3-40A9-84A4-1AB1037792AD}|LoanOriginationCreditDecisionSystem.csproj|solutionrelative:areas\\loanadministration\\models\\createloanviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5D8E33E-6D6C-4469-908C-7D77E47D9125}|..\\LoanOrigination.Domain\\LoanOrigination.Domain.csproj|c:\\users\\23326\\desktop\\fbn\\loanorigination.domain\\entities\\loanapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5D8E33E-6D6C-4469-908C-7D77E47D9125}|..\\LoanOrigination.Domain\\LoanOrigination.Domain.csproj|c:\\users\\23326\\desktop\\fbn\\loanorigination.domain\\services\\creditassessmentdomainservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5D8E33E-6D6C-4469-908C-7D77E47D9125}|..\\LoanOrigination.Domain\\LoanOrigination.Domain.csproj|c:\\users\\23326\\desktop\\fbn\\loanorigination.domain\\services\\icreditassessmentdomainservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5D8E33E-6D6C-4469-908C-7D77E47D9125}|..\\LoanOrigination.Domain\\LoanOrigination.Domain.csproj|c:\\users\\23326\\desktop\\fbn\\loanorigination.domain\\enums\\loan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9ADD35C7-A918-4DD5-9A14-BC3CBDC247D1}|..\\LoanOrigination.Infrastructure\\LoanOrigination.Infrastructure.csproj|c:\\users\\23326\\desktop\\fbn\\loanorigination.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5370DC76-3FB3-40A9-84A4-1AB1037792AD}|LoanOriginationCreditDecisionSystem.csproj|c:\\users\\23326\\desktop\\fbn\\loanoriginationcreditdecisionsystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5370DC76-3FB3-40A9-84A4-1AB1037792AD}|LoanOriginationCreditDecisionSystem.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5370DC76-3FB3-40A9-84A4-1AB1037792AD}|LoanOriginationCreditDecisionSystem.csproj|c:\\users\\23326\\desktop\\fbn\\loanoriginationcreditdecisionsystem\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5370DC76-3FB3-40A9-84A4-1AB1037792AD}|LoanOriginationCreditDecisionSystem.csproj|solutionrelative:views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5370DC76-3FB3-40A9-84A4-1AB1037792AD}|LoanOriginationCreditDecisionSystem.csproj|c:\\users\\23326\\desktop\\fbn\\loanoriginationcreditdecisionsystem\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5370DC76-3FB3-40A9-84A4-1AB1037792AD}|LoanOriginationCreditDecisionSystem.csproj|solutionrelative:views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5370DC76-3FB3-40A9-84A4-1AB1037792AD}|LoanOriginationCreditDecisionSystem.csproj|c:\\users\\23326\\desktop\\fbn\\loanoriginationcreditdecisionsystem\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5370DC76-3FB3-40A9-84A4-1AB1037792AD}|LoanOriginationCreditDecisionSystem.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "InMemoryLoanRepository.cs",
+              "DocumentMoniker": "C:\\Users\\23326\\Desktop\\FBN\\LoanOrigination.Infrastructure\\Repository\\InMemoryLoanRepository.cs",
+              "RelativeDocumentMoniker": "..\\LoanOrigination.Infrastructure\\Repository\\InMemoryLoanRepository.cs",
+              "ToolTip": "C:\\Users\\23326\\Desktop\\FBN\\LoanOrigination.Infrastructure\\Repository\\InMemoryLoanRepository.cs",
+              "RelativeToolTip": "..\\LoanOrigination.Infrastructure\\Repository\\InMemoryLoanRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T00:34:49.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "C:\\Users\\23326\\Desktop\\FBN\\LoanOriginationCreditDecisionSystem\\Global.asax.cs",
+              "RelativeDocumentMoniker": "Global.asax.cs",
+              "ToolTip": "C:\\Users\\23326\\Desktop\\FBN\\LoanOriginationCreditDecisionSystem\\Global.asax.cs",
+              "RelativeToolTip": "Global.asax.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T00:31:06.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ILoanApplicationRepository.cs",
+              "DocumentMoniker": "C:\\Users\\23326\\Desktop\\FBN\\LoanOrigination.Infrastructure\\Repository\\ILoanApplicationRepository.cs",
+              "RelativeDocumentMoniker": "..\\LoanOrigination.Infrastructure\\Repository\\ILoanApplicationRepository.cs",
+              "ToolTip": "C:\\Users\\23326\\Desktop\\FBN\\LoanOrigination.Infrastructure\\Repository\\ILoanApplicationRepository.cs",
+              "RelativeToolTip": "..\\LoanOrigination.Infrastructure\\Repository\\ILoanApplicationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T23:41:33.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ILoanApplicationService.cs",
+              "DocumentMoniker": "C:\\Users\\23326\\Desktop\\FBN\\LoanOrigination.Application\\Services\\ILoanApplicationService.cs",
+              "RelativeDocumentMoniker": "..\\LoanOrigination.Application\\Services\\ILoanApplicationService.cs",
+              "ToolTip": "C:\\Users\\23326\\Desktop\\FBN\\LoanOrigination.Application\\Services\\ILoanApplicationService.cs",
+              "RelativeToolTip": "..\\LoanOrigination.Application\\Services\\ILoanApplicationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T23:40:34.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoanApplicationService.cs",
+              "DocumentMoniker": "C:\\Users\\23326\\Desktop\\FBN\\LoanOrigination.Application\\Services\\LoanApplicationService.cs",
+              "RelativeDocumentMoniker": "..\\LoanOrigination.Application\\Services\\LoanApplicationService.cs",
+              "ToolTip": "C:\\Users\\23326\\Desktop\\FBN\\LoanOrigination.Application\\Services\\LoanApplicationService.cs",
+              "RelativeToolTip": "..\\LoanOrigination.Application\\Services\\LoanApplicationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T23:58:04.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoanApplication.cs",
+              "DocumentMoniker": "C:\\Users\\23326\\Desktop\\FBN\\LoanOrigination.Domain\\Entities\\LoanApplication.cs",
+              "RelativeDocumentMoniker": "..\\LoanOrigination.Domain\\Entities\\LoanApplication.cs",
+              "ToolTip": "C:\\Users\\23326\\Desktop\\FBN\\LoanOrigination.Domain\\Entities\\LoanApplication.cs",
+              "RelativeToolTip": "..\\LoanOrigination.Domain\\Entities\\LoanApplication.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T23:39:29.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CreateLoanViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\23326\\Desktop\\FBN\\LoanOriginationCreditDecisionSystem\\Areas\\LoanAdministration\\Models\\CreateLoanViewModel.cs",
+              "RelativeDocumentMoniker": "Areas\\LoanAdministration\\Models\\CreateLoanViewModel.cs",
+              "ToolTip": "C:\\Users\\23326\\Desktop\\FBN\\LoanOriginationCreditDecisionSystem\\Areas\\LoanAdministration\\Models\\CreateLoanViewModel.cs",
+              "RelativeToolTip": "Areas\\LoanAdministration\\Models\\CreateLoanViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T00:07:14.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoanController.cs",
+              "DocumentMoniker": "C:\\Users\\23326\\Desktop\\FBN\\LoanOriginationCreditDecisionSystem\\Areas\\LoanAdministration\\Controllers\\LoanController.cs",
+              "RelativeDocumentMoniker": "Areas\\LoanAdministration\\Controllers\\LoanController.cs",
+              "ToolTip": "C:\\Users\\23326\\Desktop\\FBN\\LoanOriginationCreditDecisionSystem\\Areas\\LoanAdministration\\Controllers\\LoanController.cs",
+              "RelativeToolTip": "Areas\\LoanAdministration\\Controllers\\LoanController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T00:05:15.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CreditAssessmentDomainService.cs",
+              "DocumentMoniker": "C:\\Users\\23326\\Desktop\\FBN\\LoanOrigination.Domain\\Services\\CreditAssessmentDomainService.cs",
+              "RelativeDocumentMoniker": "..\\LoanOrigination.Domain\\Services\\CreditAssessmentDomainService.cs",
+              "ToolTip": "C:\\Users\\23326\\Desktop\\FBN\\LoanOrigination.Domain\\Services\\CreditAssessmentDomainService.cs",
+              "RelativeToolTip": "..\\LoanOrigination.Domain\\Services\\CreditAssessmentDomainService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T00:01:19.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ICreditAssessmentDomainService.cs",
+              "DocumentMoniker": "C:\\Users\\23326\\Desktop\\FBN\\LoanOrigination.Domain\\Services\\ICreditAssessmentDomainService.cs",
+              "RelativeDocumentMoniker": "..\\LoanOrigination.Domain\\Services\\ICreditAssessmentDomainService.cs",
+              "ToolTip": "C:\\Users\\23326\\Desktop\\FBN\\LoanOrigination.Domain\\Services\\ICreditAssessmentDomainService.cs",
+              "RelativeToolTip": "..\\LoanOrigination.Domain\\Services\\ICreditAssessmentDomainService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T23:53:12.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Loan.cs",
+              "DocumentMoniker": "C:\\Users\\23326\\Desktop\\FBN\\LoanOrigination.Domain\\Enums\\Loan.cs",
+              "RelativeDocumentMoniker": "..\\LoanOrigination.Domain\\Enums\\Loan.cs",
+              "ToolTip": "C:\\Users\\23326\\Desktop\\FBN\\LoanOrigination.Domain\\Enums\\Loan.cs",
+              "RelativeToolTip": "..\\LoanOrigination.Domain\\Enums\\Loan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T23:49:49.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\23326\\Desktop\\FBN\\LoanOrigination.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "..\\LoanOrigination.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\23326\\Desktop\\FBN\\LoanOrigination.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "..\\LoanOrigination.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T00:00:41.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\23326\\Desktop\\FBN\\LoanOriginationCreditDecisionSystem\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\23326\\Desktop\\FBN\\LoanOriginationCreditDecisionSystem\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T23:33:57.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "C:\\Users\\23326\\Desktop\\FBN\\LoanOriginationCreditDecisionSystem\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\About.cshtml",
+              "ToolTip": "C:\\Users\\23326\\Desktop\\FBN\\LoanOriginationCreditDecisionSystem\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "Views\\Home\\About.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-26T23:33:34.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "C:\\Users\\23326\\Desktop\\FBN\\LoanOriginationCreditDecisionSystem\\Views\\Home\\Contact.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Contact.cshtml",
+              "ToolTip": "C:\\Users\\23326\\Desktop\\FBN\\LoanOriginationCreditDecisionSystem\\Views\\Home\\Contact.cshtml",
+              "RelativeToolTip": "Views\\Home\\Contact.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-26T23:33:31.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\23326\\Desktop\\FBN\\LoanOriginationCreditDecisionSystem\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\23326\\Desktop\\FBN\\LoanOriginationCreditDecisionSystem\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-26T23:33:26.935Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
